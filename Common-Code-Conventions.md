@@ -2,15 +2,17 @@
 
 ### Component, class, file, local variable, field and function names
 - Use camelCase 
+    - Eg: `myVariable`
 
 ### Global variables and constants
 - Use words in all caps, separated by underscores
-- Eg: `THIS_IS_A_CONST`
+    - Eg: `THIS_IS_A_CONST`
 
 ### Variable Names
 - Use descriptive variable names
 - Not too long, max of 2-3 English words
 
+<br />
 
 ## Indentation and Spacing
 
@@ -20,33 +22,43 @@
 
 ### Spacing
 - No space to be left between the brackets () and input parameters to a function, loop, etc. 
-- Eg: `function testFunction(String s)`
-- Eg: `for(i = 0; i < array.length; i++)`
+    ```js
+    function testFunction(String s)
+    ```
+    ```js
+    for(i = 0; i < array.length; i++)
+    ```
 
 - Spaces to be left inside the curly braces when supplying a prop
-- Eg: function ReactComponent({ articles })
+    ```js
+    function ReactComponent({ articles })
+    ```
 
 ### Empty Lines
 - Leave 1 empty line before and after a function
 - No empty line at the end of a file
 - Group variables together (wherever it makes sense) without any empty lines in between variable declarations
 
-#### Linter
+### Linter
 - Use the same IDE linter
 
+<br />
 
 ## Braces and Semicolons
 
 ### Braces
 - Opening braces for functions and loops to be placed on the same line as the function/loop declaration 
-- Eg: `function testFunction {
-        console.log("HELLO"); 
-      }`
+    ```js
+    function testFunction {
+        console.log("HELLO");
+    }
+    ```
 
 ### Semicolons
 - Add a semicolon after each line of code (apart from when not required, for example after function signatures)
-- Eg: console.log("HELLO"); 
+- Eg: `console.log("HELLO");`
 
+<br />
 
 ## Length and Width Constraints
 
@@ -59,15 +71,22 @@
 ### Line Width
 - Limit the line length to a max of 120 characters
 
+<br />
 
 ##  Comments
 - Use single line comments for inline commenting or for explaining a single line of code (leave a space after the //)
-- Eg: // This is a comment
+    ```js
+    // This is a comment
+    ```
 
 - Use multi line comments for comments above function declarations, at the top of the file or for having explanations longer than one line
-- Eg: /* JavaScript
-         code  */
+    ```js
+    /* This is a 
+       multi-line 
+       comment */
+    ```
 
+<br />
 
 ## Package Management
 
