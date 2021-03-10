@@ -1,1 +1,1 @@
-Insert text here
+Make sure to use the [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
