@@ -36,7 +36,7 @@
 
 ### Empty Lines
 - Leave 1 empty line before and after a function
-- No empty line at the end of a file
+- Leave an empty line at the end of a file
 - Group variables together (wherever it makes sense) without any empty lines in between variable declarations
 
 ### Linter
