@@ -1,8 +1,12 @@
 ## Naming Conventions
 
-### Component, class, file, local variable, field and function names
+### Local variable, field and function names
 - Use camelCase 
     - Eg: `myVariable`
+
+### Component, class, file names
+- Use CamelCase with an upper case letter at the start 
+    - Eg: `FileName`
 
 ### Global variables and constants
 - Use words in all caps, separated by underscores
@@ -89,6 +93,10 @@
 <br />
 
 ## Package Management
+
+### Package Names
+- Package names must be in lower case
+    - Eg: `enums`
 
 ### File Hierarchy
 - Keep files which belong together in the same folder/package and use a good package structure with sub packages if required
