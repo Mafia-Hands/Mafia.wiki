@@ -6,7 +6,7 @@ The Mafia game has different versions and we implemented two versions: **One-nig
 
 **Roles:** 1 Mafia, 1 Detective, 1 Medic, 1 Jester, and 2 Civilians
 
-** Win conditions:**
+**Win conditions:**
 1. Mafia wins if a non-mafia gets killed in the voting phase
 2. Civilians wins if a mafia gets killed in the voting phase
 3. Jester wins if themselves gets killed in the voting phase
