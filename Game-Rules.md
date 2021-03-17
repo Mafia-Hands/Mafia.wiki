@@ -3,6 +3,7 @@ The Mafia game has different versions and we implemented two versions: **One-nig
 
 ## One-night version
 **Number of players:** 6 players
+
 **Roles:** 1 Mafia/Werewolf, 1 Sheriff, 1 Medic, 1 Tanner, and 2 Villagers
 
 ### Win conditions
