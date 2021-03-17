@@ -1,0 +1,15 @@
+* **General Info**
+    * [Getting Started](https://github.com/Mafia-Hands/Mafia/wiki/Getting-Started)
+    * [Contributing Guidelines](https://github.com/Mafia-Hands/Mafia/wiki/Contributing-Guidelines)
+    * [Common Code Conventions](https://github.com/Mafia-Hands/Mafia/wiki/Common-Code-Conventions)
+    * [License](https://github.com/Mafia-Hands/Mafia/wiki/License)
+    * [Code of Conduct](https://github.com/Mafia-Hands/Mafia/wiki/Code-of-Conduct)
+* **Game Details**
+    * [Mafia Game Rules](https://github.com/Mafia-Hands/Mafia/wiki/Game-Rules)
+    * [Mafia Game Structure Design](https://github.com/Mafia-Hands/Mafia/wiki/Game-Structure-Design)
+* **Project Details**
+    * [Team](https://github.com/Mafia-Hands/Mafia/wiki/Team)
+    * [Meeting Minutes](https://github.com/Mafia-Hands/Mafia/wiki/Meeting-Minutes)
+* **Implementation Details**
+    * [Frontend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Frontend-Tech)
+    * [Backend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Tech)
