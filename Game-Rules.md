@@ -4,11 +4,11 @@ The Mafia game has different versions and we implemented two versions: **One-nig
 ## One-night version
 **Number of players:** 6 players
 
-**Roles:** 1 Mafia/Werewolf, 1 Sheriff, 1 Medic, 1 Tanner, and 2 Villagers
+**Roles:** 1 Mafia, 1 Detective, 1 Medic, 1 Jester, and 2 Civilians
 
 ### Win conditions
-1. Werewolf wins if a non-werewolf gets killed in the voting phase
-2. Villager wins if a werewolf gets killed in the voting phase
-3. Tanner wins if themselves gets killed in the voting phase
-4. Werewolf wins if werewolves equal number of non-werewolves
-5. Villager wins if all werewolves are killed
+1. Mafia wins if a non-mafia gets killed in the voting phase
+2. Civilians wins if a mafia gets killed in the voting phase
+3. Jester wins if themselves gets killed in the voting phase
+4. Mafia wins if Mafia has an equal number of non-mafia
+5. Civilians wins if all Mafias are killed
