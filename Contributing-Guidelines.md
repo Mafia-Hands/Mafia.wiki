@@ -35,6 +35,13 @@ For bug reports, provide as much information as you can so that the person who f
 For all new issues, please make sure you check the open issues first to avoid creating duplicate issues.  
 If more than one person works on an issue, ensure this is documented in the issue and pull request comments.
 
+## How to sync with Mafia-Hands repo
+* Ensure that you upstream is set in local branch, if not, run `git remote add upstream https://github.com/Mafia-Hands/Mafia`
+* `git fetch upstream main` to track the upstream changes
+* `git pull upstream main` to update your local main branch
+* `git log` to ensure that you have pulled in the changes
+* `git push` to push your synced changes to your forked branch
+
 ## Process to sync upstream and discard changes in your forked branch if they are out of sync (Dangerous)
 * Ensure that you upstream is set in local branch, if not, run `git remote add upstream https://github.com/Mafia-Hands/Mafia`
 * Now that you have upstream setup, you will need to delete your local main branch, so **make sure your changes are already merged**!
