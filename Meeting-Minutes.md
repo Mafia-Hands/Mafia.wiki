@@ -65,9 +65,9 @@ The due date of tasks was set to 13/03/21 as well.
 2. Further tasks such as create a bottom taskbar, tidy up lobby screen UI, create player table improvements, create theme colours to integrate on to all components were created and assigned. 
 3. Deadline on Tuesday, to allow for sufficient time in integrating both backend and frontend together. 
 
-#Team Meeting - 15/3/21
+# Team Meeting - 15/3/21
 
-##Key Points: 
+## Key Points: 
 1. To switch to "Jest" for all testing.
 2. Allow domain models to extract and be used by the frontend.
 3. Minor adjustments required to the UI of the playing screen.
