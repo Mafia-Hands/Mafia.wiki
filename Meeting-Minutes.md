@@ -45,9 +45,9 @@ The tasks were assigned according to team member preferences and a deadline was 
 
 The due date of tasks was set to 13/03/21 as well. 
 
-#Backend Meeting - 13/03/21
+# Backend Meeting - 13/03/21
 
-##Key Points: 
+## Key Points: 
 1. Make a PR draft if it hasn't already been implemented 
 2. Add a notes section to the documentation 
 3. Assign people to look after issues and pull requests.
