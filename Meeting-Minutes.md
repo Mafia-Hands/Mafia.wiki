@@ -15,7 +15,7 @@ The meeting concluded with everyone been given four days to find API of media ap
 1. Analysing the API's we decided to change our application to a game. 
 2. The game we choose was based on a current game as we didn't want to create new mechanics.
 3. Our own rules of the game were drafted up but may change depending on member input. 
-4. Decided on code rules, implementation and how we were going to go about our pull requests etc.(More information can be found in the wiki)
+4. Decided on common code conventions, implementations and how we were going to go about our pull requests and merges (More info can on these can be found in the wiki).
 
 Meeting concluded and we would meet again in two days to decide how to split the project up. 
 
@@ -30,7 +30,53 @@ Meeting concluded and we would meet again in two days to decide how to split the
 
 # Frontend Meeting - 10/03/21
 
+## Key Points:
+1. The following skeleton features were needed to start the front end design: Home screen page, player list, game setting page, chatbox, player, status bar and player info, roles and rules pop-up, table and player placement, timer component and a code formatter. 
+
+The tasks were assigned according to team member preferences and a deadline was given of 13/03/21 to get everything done. 
+
+# Backend Meeting - 10/3/21
+
+## Key Points:
+1. Tasks weren't changed from the whole team meeting and were kept the same. 
+2. An important note: Develop the format to communicate with the frontend. 
+3. Use socket.io to design the architecture.
+4. Deployment of Netilfy and CD. 
+
+The due date of tasks was set to 13/03/21 as well. 
+
+#Backend Meeting - 13/03/21
+
+##Key Points: 
+1. Make a PR draft if it hasn't already been implemented 
+2. Add a notes section to the documentation 
+3. Assign people to look after issues and pull requests.
+4. Create Github actions for features and tests. 
+5. Create server socket calls. 
+6. Implement logic for win conditions and any other conditions that may cause game to end early. 
+7. Implement getters, setters and delete. 
+
+ Have done by the next team meeting which is on the 15/3/21. 
+
+# Frontend Meeting - 14/3/21
+
 ## Key Points: 
+1. Discussed a standard workflow for Github using the templates provided. 
+2. Further tasks such as create a bottom taskbar, tidy up lobby screen UI, create player table improvements, create theme colours to integrate on to all components were created and assigned. 
+3. Deadline on Tuesday, to allow for sufficient time in integrating both backend and frontend together. 
+
+#Team Meeting - 15/3/21
+
+##Key Points: 
+1. To switch to "Jest" for all testing.
+2. Allow domain models to extract and be used by the frontend.
+3. Minor adjustments required to the UI of the playing screen.
+4. Start integration of frontend and backend. Assigned to a few members of each group. 
+5. All other members have been tasked to work on UI improvement, CSS and the creation of the documentation. 
+
+
+
+
 
 
 
