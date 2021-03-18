@@ -2,7 +2,7 @@
 |-----------------|---------------------------|--------------------|
 | Leon            | lchi184@aucklanduni.ac.nz | UltimaKuma         |
 | Reeve           | rdcu227@aucklanduni.ac.nz | reeved             |
-| Jiawei / Keivn  | jge385@aucklanduni.ac.nz  | jge385             |
+| Jiawei / Kevin  | jge385@aucklanduni.ac.nz  | jge385             |
 | Tom             | tgue760@aucklanduni.ac.nz | tguernier          |
 | Daniel          | dhor051@aucklanduni.ac.nz | Dhors              |
 | Maric           | skim772@aucklanduni.ac.nz | MKTPR              |
