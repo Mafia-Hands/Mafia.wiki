@@ -19,3 +19,23 @@ Medic will decide who life to save that night.
 3. Jester wins if themselves gets killed in the voting phase
 4. Mafia wins if Mafia has an equal number of non-mafia
 5. Civilians wins if all Mafias are killed
+
+### Determining the number of players
+The idealized final version of the game would accommodate for a flexible 5-15 players. To calculate the roles for the players:
+
+**Mafia**
+The calculation for the number of mafia differs depending on the number of players. Below a certain threshold `11`, that being the number of players, the number of mafia can be determined by: `numOfPlayers / 6`. Above the threshold would be `numOfPlayers / 10`.
+
+**Detective**
+`numOfPlayers / 10`
+
+**Medics**
+`numOfPlayers / 10`
+
+**Jester**
+`numOfPlayers / 14`
+
+**Civilians**
+This would be the `numOfPlayers` minus all the other allocated roles.
+
+These calculations are rounded up, and can have different thresholds and divisors. These can be adjusted in the project `config.json` file.
