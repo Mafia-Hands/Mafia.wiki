@@ -18,9 +18,9 @@ Contributions of each Team Member can be found in our [Contributions Page.](http
 | Sky Nguyen      | pugn057@aucklanduni.ac.nz | skyn310198         |
 | Siyu Qian       | sqia779@aucklanduni.ac.nz | SiyuQian           |
 | Sreeniketh Raghavan | srag400@aucklanduni.ac.nz | SreenikethRaghavan |
+| Justin Teo      | jteo158@aucklanduni.ac.nz | jteo97             |
 | Arjun Thakur    | atha670@aucklanduni.ac.nz | atha670            |
 | Anmol Thapar    | atha969@aucklanduni.ac.nz | absternator        |
 | Alan Thomas     | atho637@aucklanduni.ac.nz | ateagit            |
 | Zheyuan Xiao    | zxia545@aucklanduni.ac.nz | zxia545            |
 | Seif Younes     | syou477@aucklanduni.ac.nz | seif-y             |
-| Justin Teo      | jteo158@aucklanduni.ac.nz | jteo97             |
