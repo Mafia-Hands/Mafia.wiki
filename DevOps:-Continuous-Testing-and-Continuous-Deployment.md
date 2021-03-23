@@ -30,5 +30,5 @@ Instruction for creating frontend CD pipeline on Heroku:
 
 Instruction for creating a backend CD pipeline is similar, except that the value of the `PROJECT_PATH` should be changed to `backend`.
 
-## The backend link shows `Application Error`?
-This is due to the backend crashed from a runtime exception. You'll need to manually restart the server on Heroku.
+## The backend link shows `Application Error` and the Socket.IO shows "CORS error"?
+This is due to the backend application crashed from a runtime exception. You'll need to manually restart the server on Heroku.
