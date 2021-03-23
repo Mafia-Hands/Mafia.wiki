@@ -1,4 +1,4 @@
-# Socket.io message passing example
+# Socket.io "reset-lobby" Example
 
 ## Client	
 Message to reset lobby emitted from the browser (client) to the server
