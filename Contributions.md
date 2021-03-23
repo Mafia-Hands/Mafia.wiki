@@ -2,10 +2,10 @@ This page contains a list of contributions by each Team Member.
 
 Click one of the names below to quickly go to that Team Member:
 
-[Leon Chin](#leon-chin) &nbsp;&nbsp;&nbsp;&nbsp; [Reeve D'Cunha](#reeve-dcunha) &nbsp;&nbsp;&nbsp;&nbsp; [Jiawei Ge]() &nbsp;&nbsp;&nbsp;&nbsp;[Tom Guernier]() &nbsp;&nbsp;&nbsp;&nbsp;[Daniel Hor]() &nbsp;&nbsp;&nbsp;&nbsp; [Maric Kim]()  
-[Xiaobin Lin]() &nbsp;&nbsp;&nbsp;&nbsp; [Jennifer Lowe]() &nbsp;&nbsp;&nbsp;&nbsp; [Jaimee McLaughlan]() &nbsp;&nbsp;&nbsp;&nbsp; [Sky Nguyen]() &nbsp;&nbsp;&nbsp;&nbsp; [Siyu Qian]() &nbsp;&nbsp;&nbsp;&nbsp;  
-[Sreeniketh Raghavan]() &nbsp;&nbsp;&nbsp;&nbsp; [Justin Teo]() &nbsp;&nbsp;&nbsp;&nbsp; [Arjun Thakur]() &nbsp;&nbsp;&nbsp;&nbsp; [Anmol Thapar]() &nbsp;&nbsp;&nbsp;&nbsp; [Alan Thomas]()  
-[Zheyuan Xiao]() &nbsp;&nbsp;&nbsp;&nbsp; [Seif Younes]()
+[Leon Chin](#leon-chin) &nbsp;&nbsp;&nbsp;&nbsp; [Reeve D'Cunha](#reeve-dcunha) &nbsp;&nbsp;&nbsp;&nbsp; [Jiawei Ge](#jiawei-ge) &nbsp;&nbsp;&nbsp;&nbsp;[Tom Guernier](#tom-guernier) &nbsp;&nbsp;&nbsp;&nbsp;[Daniel Hor](#daniel-hor) &nbsp;&nbsp;&nbsp;&nbsp; [Maric Kim](#maric-kim)  
+[Xiaobin Lin](#xiaobin-lin) &nbsp;&nbsp;&nbsp;&nbsp; [Jennifer Lowe](#jennifer-lowe) &nbsp;&nbsp;&nbsp;&nbsp; [Jaimee McLaughlan](#jaimee-mclaughlan) &nbsp;&nbsp;&nbsp;&nbsp; [Sky Nguyen](#sky-nguyen) &nbsp;&nbsp;&nbsp;&nbsp; [Siyu Qian](#siyu-qian) &nbsp;&nbsp;&nbsp;&nbsp;  
+[Sreeniketh Raghavan](#sreeniketh-raghavan) &nbsp;&nbsp;&nbsp;&nbsp; [Justin Teo](#justin-teo) &nbsp;&nbsp;&nbsp;&nbsp; [Arjun Thakur](#arjun-thaker) &nbsp;&nbsp;&nbsp;&nbsp; [Anmol Thapar](#anmol-thaper) &nbsp;&nbsp;&nbsp;&nbsp; [Alan Thomas](#alan-thomas)  
+[Zheyuan Xiao](#zheyuan-xiao) &nbsp;&nbsp;&nbsp;&nbsp; [Seif Younes](#seif-younes)
 
 ***
 ### Leon Chin
