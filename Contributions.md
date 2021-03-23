@@ -49,6 +49,15 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Xiaobin Lin
+* GitHub project management (Issue templates, GitHub Project Kanban, Branch rules etc.)
+* DevOps
+    * Continuous Integration Testing via GitHub Actions
+    * Continuous Deployment via Heroku 
+    * Investigate server build/crash logs
+* `create-lobby` and `lobby-code` event handlers in the backend, and its associated integration tests
+* Various bug fixes in the frontend and backend during integration
+* Create puppeteer automation tests at the frontend to speed up manual testing/debugging process 
+* Documentation
 
 ***
 ### Jennifer Lowe
