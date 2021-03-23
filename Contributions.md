@@ -85,7 +85,10 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Zheyuan Xiao
-
+* Response for the timer component 
+* Helped to build the animation - text fade in
+* Frontend code review
+* Documentation
 ***
 ### Seif Younes
 
