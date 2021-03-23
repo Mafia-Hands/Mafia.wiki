@@ -12,8 +12,10 @@ Welcome to the Mafia wiki!
     * [Mafia Game Structure Design](https://github.com/Mafia-Hands/Mafia/wiki/Game-Structure-Design)
 * **Project Details**
     * [Team](https://github.com/Mafia-Hands/Mafia/wiki/Team)
+    * [Contributions](https://github.com/Mafia-Hands/Mafia/wiki/Contributions)
     * [Meeting Minutes](https://github.com/Mafia-Hands/Mafia/wiki/Meeting-Minutes)
 * **Implementation Details**
     * [Frontend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Frontend-Tech)
     * [Backend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Tech)
+    * [Socket.io Examples](https://github.com/Mafia-Hands/Mafia/wiki/Socket.io-Examples) 
     * [DevOps: Continuous Testing and Continuous Deployment](https://github.com/Mafia-Hands/Mafia/wiki/DevOps:-Continuous-Testing-and-Continuous-Deployment)
