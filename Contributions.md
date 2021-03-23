@@ -23,14 +23,14 @@ Click one of the names below to quickly go to that Team Member:
 ### Daniel Hor
 * Mafia Game screen diagrams 
 * Mafia Game Wireframes
-* domain model classes
-* domain model tests
+* Domain model classes
+* Tests for Domain model 
 * Backend event handlers for lobby-ready and start-game
-* tests for event handlers lobby-ready and start-game 
-* integration of frontend with backend
-* frontend logic for medic and mafia night abilities and player voting during day
-* frontend logic for dead players during night
-* additional CSS for join-game + game-over screens. 
+* Tests for event handlers for lobby-ready and start-game 
+* Integration of frontend with backend
+* Frontend logic for medic and mafia night abilities and player voting during day
+* Frontend logic for dead players during night
+* Additional CSS for join-game + game-over screens. 
 ***
 ### Maric Kim
 
