@@ -8,11 +8,11 @@ Contributions of each Team Member can be found in our [Contributions Page.](http
 |-----------------|---------------------------|--------------------|
 | Leon Chin       | lchi184@aucklanduni.ac.nz | UltimaKuma         |
 | Reeve D'Cunha   | rdcu227@aucklanduni.ac.nz | reeved             |
-| Jiawei Ge       | jge385@aucklanduni.ac.nz  | jge385             |
+| Jiawei (Kevin) Ge       | jge385@aucklanduni.ac.nz  | jge385             |
 | Tom Guernier    | tgue760@aucklanduni.ac.nz | tguernier          |
 | Daniel Hor      | dhor051@aucklanduni.ac.nz | Dhors              |
 | Maric Kim       | skim772@aucklanduni.ac.nz | MKTPR              |
-| Xiaobin Lin     | xlin928@aucklanduni.ac.nz | LinDaBot           |
+| Xiaobin (David) Lin     | xlin928@aucklanduni.ac.nz | LinDaBot           |
 | Jennifer Lowe   | jlow987@aucklanduni.ac.nz | parfei             |
 | Jaimee McLaughlan | jmcl168@aucklanduni.ac.nz | jmcl168            |
 | Sky Nguyen      | pugn057@aucklanduni.ac.nz | skyn310198         |
@@ -22,5 +22,5 @@ Contributions of each Team Member can be found in our [Contributions Page.](http
 | Arjun Thakur    | atha670@aucklanduni.ac.nz | atha670            |
 | Anmol Thapar    | atha969@aucklanduni.ac.nz | absternator        |
 | Alan Thomas     | atho637@aucklanduni.ac.nz | ateagit            |
-| Zheyuan Xiao    | zxia545@aucklanduni.ac.nz | zxia545            |
+| Zheyuan (Tony) Xiao    | zxia545@aucklanduni.ac.nz | zxia545            |
 | Seif Younes     | syou477@aucklanduni.ac.nz | seif-y             |
