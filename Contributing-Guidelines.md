@@ -38,7 +38,7 @@ Use the PR title to summerise changes; and the body to give further detail on sp
 
 All PRs must be reviewed and approved by at least one other team member before being merged. A review means running the test suite, running the code, and ensuring the code works as expected.
 
-When completely a PR make sure you use 'Squash & Merge'.  
+When completing a PR make sure you use 'Squash & Merge' (some early PRs did not do this, disregard them).  
 
   
 ## Creating issues
