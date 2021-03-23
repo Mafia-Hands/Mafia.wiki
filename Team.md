@@ -2,6 +2,8 @@ This project was initially created by Team 4 (Mafia Hands) of the SOFTENG 701 Cl
 
 ## __**Team 4:**__
 
+Contributions of each Team Member can be found in our [Contributions Page.](https://github.com/Mafia-Hands/Mafia/wiki/Contributions)
+
 | Name            | Uni Email                 | Github Username    |
 |-----------------|---------------------------|--------------------|
 | Leon Chin       | lchi184@aucklanduni.ac.nz | UltimaKuma         |
