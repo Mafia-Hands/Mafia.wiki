@@ -66,7 +66,10 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Justin Teo
-Domain models set up, join lobby and voting socket implementation with tests, nickname validation in frontend, documentation
+* Domain models set up
+* Join lobby and voting socket implementation with tests 
+* Nickname validation in frontend
+* Documentation
 ***
 ### Arjun Thakur
 
