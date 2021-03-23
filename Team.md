@@ -1,3 +1,7 @@
+This project was initially created by Team 4 (Mafia Hands) of the SOFTENG 701 Class of 2021. This project was continued by _____
+
+## __**Team 4:**__
+
 | Name            | Uni Email                 | Github Username    |
 |-----------------|---------------------------|--------------------|
 | Leon Chin       | lchi184@aucklanduni.ac.nz | UltimaKuma         |
