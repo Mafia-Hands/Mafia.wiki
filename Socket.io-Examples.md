@@ -27,4 +27,6 @@ All clients that are listening on the “reset-lobby-update” message in the sa
 socket.on('reset-lobby-update', onResetLobby);
 ```
 
+
+# Further Information and Examples
 For further documentation please refer to socket.io documentation here ([client docs](https://socket.io/docs/v3/client-api/index.html), [server docs](https://socket.io/docs/v3/server-api/index.html)) or reference the [socket.io cheatsheet](https://socket.io/docs/v3/emit-cheatsheet/) . Also take a look at a [sample chat implementation with socket.io](https://github.com/socketio/socket.io/tree/master/examples/chat).
