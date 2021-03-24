@@ -10,8 +10,8 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Whole Team
-PR review
-Documentation
+* PR review
+* Documentation
 
 
 ***
