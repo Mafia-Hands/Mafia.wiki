@@ -17,7 +17,9 @@ The mock game component can be found at `backend/test/mocks/MafiaGameMock.js`. T
 - `addPlayer`: adds a single new player to a game. The game's room ID needs to be passed to this function.
 - `addPlayers`: same as addPlayer, but takes a list of players to add as input, instead of a single player.
 - `addMafiaVote`: adds a vote from a mafia player to another player in the specified game.
-- `switchPlayer`: switches the player from the test client socket to another player. Allows a single socket to take the role of multiple different players.
+- `addTrialVote`: adds votes for killing off players during a trial.
+- `addDayVote`: adds a vote from a player to another player, when voting to put people on trial.
+- `switchHostPlayer`: switches the player from the test client socket to another player. Allows a single socket to take the role of multiple different players.
 
 # Integration Tests
 
