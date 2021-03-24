@@ -1,3 +1,6 @@
+This project follows the conventions listed in the Airbnb Javascript Style Guide. Linting has also been configured to follow this convention. 
+[Click Here](https://github.com/airbnb/javascript) if you would like to read the whole guide, but the most common conventions are listed below.
+
 ## Naming Conventions
 
 ### Local variable, field and function names
