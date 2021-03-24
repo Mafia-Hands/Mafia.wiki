@@ -9,6 +9,12 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Leon Chin
+* Planned out backend architecture
+* Designed socket.io API documentation
+* Implemented backend endpoint to "reset-lobby"
+* Created backend integration tests
+* Created socket.io examples in the wiki
+* Reviewed backend PRs
 
 ***
 ### Reeve D'Cunha
