@@ -109,7 +109,7 @@ Click one of the names below to quickly go to that Team Member:
 * Created the first iteration of the game over screen component
 * Wiki pages
 * Enhancements to pages after first full integration was achieved
-* Identifying bugs 
+* Bug identification 
 
 ***
 ### Anmol Thapar
