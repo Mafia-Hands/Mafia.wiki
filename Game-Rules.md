@@ -12,14 +12,15 @@ There are many versions of Mafia but we have chosen to implement the classic Mul
 1. At Night, Mafia will choose someone to kill, Detective will choose someone to check if the player is a Mafia or not,
 Medic will decide who life to save that night.
 2. The Jester and Civilians do not wake up at night
-3. During the day, Town Members can vote to kill someone during the Trial phase.
-3. The Jester must convince Town Members to kill them during the Trial.
-4. Once the Trial is complete, day turns to night and the cycle continues.
+3. During the day, Town Members can nominate someone to kill during the Trial phase.
+4. The Jester must convince Town Members to kill them during the Trial.
+5. When a player is on Trial, players can either vote to kill them, abstain, or choose not to vote at all.
+5. Once the Trial is complete, day turns to night and the cycle continues.
 
 **Win conditions:**
-3. Jesters wins if they get killed in a Trial.
-4. Mafia win if the number of Mafia remaining is greater than or equal to the number of good Town Members remaining.
-5. Civilians win if all Mafia members are killed.
+1. Jesters wins if they get killed in a Trial.
+2. Mafia win if the number of Mafia remaining is greater than or equal to the number of good Town Members remaining.
+3. Civilians win if all Mafia members are killed.
 
 ### Determining the number of players
 The idealized final version of the game would accommodate for a flexible 5-15 players. To calculate the roles for the players:
