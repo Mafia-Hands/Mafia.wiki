@@ -52,14 +52,17 @@ Click one of the names below to quickly go to that Team Member:
 * Mafia Game Wireframes
 * Domain model classes
 * Tests for Domain model 
-* Backend event handlers for lobby-ready and start-game
-* Tests for event handlers for lobby-ready and start-game 
-* Backend Code Reviewer
-* Integration of frontend with backend
-* tested and fixed bugs found within the integration
-* Frontend logic for medic and mafia night abilities and player voting during the day
-* Frontend logic for dead players during the night
-* Additional CSS for join-game + game-over screens. 
+* Frontend:
+    * Frontend logic for medic and mafia night abilities and player voting during the day.
+    * Frontend logic for dead players during the night.
+    * Additional CSS for join-game + game-over screens. 
+* Backend:
+    * Backend event handlers for lobby-ready and start-game.
+    * Tests for event handlers for lobby-ready and start-game.
+    * Backend Code Reviewer.
+* Integration:
+    * Integration of frontend with backend.
+    * tested and fixed bugs found within the integration.
 ***
 ### Maric Kim
 
