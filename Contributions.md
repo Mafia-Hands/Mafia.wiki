@@ -152,7 +152,13 @@ Click one of the names below to quickly go to that Team Member:
 * Backend code reviews
 ***
 ### Alan Thomas
-
+* Contributed to Figma screen diagrams
+* Implemented Table component
+* Implemented Initial player component
+* Implemented Gamestate and Lobbystate hooks
+* Helped in the integration process for frontend/backend.
+* Frontend code review
+* Helped fixing bugs in the Frontend
 ***
 ### Zheyuan Xiao
 * Response for the timer component 
