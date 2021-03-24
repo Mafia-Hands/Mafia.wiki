@@ -10,9 +10,12 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Whole Team
+PR reviews
+Documentation
 
 
 ***
+
 ### Leon Chin
 * Planned out backend architecture
 * Designed socket.io API documentation
@@ -51,6 +54,7 @@ Click one of the names below to quickly go to that Team Member:
 * Tests for Domain model 
 * Backend event handlers for lobby-ready and start-game
 * Tests for event handlers for lobby-ready and start-game 
+* Backend Code Reviewer
 * Integration of frontend with backend
 * tested and fixed bugs found within the integration
 * Frontend logic for medic and mafia night abilities and player voting during the day
