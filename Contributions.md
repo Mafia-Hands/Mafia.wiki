@@ -126,7 +126,7 @@ Click one of the names below to quickly go to that Team Member:
 * Domain models set up
 * Join lobby and voting socket implementation with tests 
 * Nickname validation in frontend
-* Documentation
+* Project documentation
 * Code reviewer
 ***
 ### Arjun Thakur
