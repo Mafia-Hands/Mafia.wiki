@@ -71,6 +71,13 @@ Click one of the names below to quickly go to that Team Member:
 ***
 ### Jaimee McLaughlan
  
+* Created the Contributing Guidelines documentation
+* Frontend Code Reviewer
+* Implemented the Game Entry Screen Component
+* Helped implement Game Over Screen component
+* Completed CSS Styling for all Screens and components
+* Implemented a colour scheme for a cohesive design
+
 ***
 ### Sky Nguyen
 * Initial Game Design
