@@ -15,6 +15,7 @@ Welcome to the Mafia wiki!
     * [Contributions](https://github.com/Mafia-Hands/Mafia/wiki/Contributions)
     * [Meeting Minutes](https://github.com/Mafia-Hands/Mafia/wiki/Meeting-Minutes)
 * **Implementation Details**
+    * [Architecture](https://github.com/Mafia-Hands/Mafia/wiki/Architecture)
     * [Frontend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Frontend-Tech)
     * [Backend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Tech)
     * [Socket.io Examples](https://github.com/Mafia-Hands/Mafia/wiki/Socket.io-Examples) 
