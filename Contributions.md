@@ -42,6 +42,16 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Jiawei Ge
+* Frontend developer
+* Frontend code reviewer
+* Implemented initial Roles and Rules screen and setting screen
+* Implemented URL path param functionality
+* Implemented entry & winning screen, and status bar transition (fade in)
+* Made Mafia favicon
+* Helped implement some components
+* Refactored code to meet ESLint rules 
+* Added comments to frontend code
+
 
 ***
 ### Tom Guernier
