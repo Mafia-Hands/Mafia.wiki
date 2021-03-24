@@ -82,6 +82,14 @@ Click one of the names below to quickly go to that Team Member:
     * tested and fixed bugs found within the integration.
 ***
 ### Maric Kim
+* Set-up ESLint environment with pre-commit hooks to enforce coding styles
+* Set up API communication workflow diagram
+* Backend:
+    * Backend event handlers for StateChangeEvents - Trial, Day, Night
+* Integration:
+    * Integration of frontend with backend.
+    * tested and fixed bugs found within the integration.
+* ESLint review - code syntax / convention fixes
 
 ***
 ### Xiaobin Lin
