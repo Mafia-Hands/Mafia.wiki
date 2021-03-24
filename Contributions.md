@@ -55,6 +55,13 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Tom Guernier
+* Frontend developer/reviewer
+* Implemented initial lobby screen
+    * Implemented player list component
+    * Implemented games settings component
+    * Implemented placeholder chat component
+* Implemented frontend detective logic
+* Cleaned up issues tab on GitHub
 
 ***
 ### Daniel Hor
