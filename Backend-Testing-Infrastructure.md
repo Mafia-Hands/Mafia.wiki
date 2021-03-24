@@ -24,3 +24,5 @@ The mock game component can be found at `backend/test/mocks/MafiaGameMock.js`. T
 # Integration Tests
 
 Integration tests aim to run through a combination of events in continuation. This is to ensure that the game flows correctly, and that the order of events and updates is correct.
+
+`IntegrationTestHelpers` contains very helpful functions that can help you set up various functionality for your integration test.
