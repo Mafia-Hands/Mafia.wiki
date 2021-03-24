@@ -7,6 +7,7 @@ Welcome to the Mafia wiki!
     * [Common Code Conventions](https://github.com/Mafia-Hands/Mafia/wiki/Common-Code-Conventions)
     * [License](https://github.com/Mafia-Hands/Mafia/wiki/License)
     * [Code of Conduct](https://github.com/Mafia-Hands/Mafia/wiki/Code-of-Conduct)
+    * [Start Up Team](https://github.com/Mafia-Hands/Mafia/wiki/Team)
 * **Game Details**
     * [Mafia Game Rules](https://github.com/Mafia-Hands/Mafia/wiki/Game-Rules)
     * [Mafia Game Structure Design](https://github.com/Mafia-Hands/Mafia/wiki/Game-Structure-Design)
