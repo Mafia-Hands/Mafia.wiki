@@ -32,6 +32,10 @@ Bug fix:
 ```bash
 bug/branch-name 
 ```    
+Refactoring:   
+```bash
+refactor/branch-name 
+```  
 
 ## Pull Request process 
 Use the PR title to summerise changes; and the body to give further detail on specific changes (reference associated issues here).  
