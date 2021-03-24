@@ -82,8 +82,10 @@ Click one of the names below to quickly go to that Team Member:
 ### Sky Nguyen
 * Initial Game Design
 * Home Screen component/page
+* Wiki pages
 * Day and Night tracker
 * Documentation
+* README.md expansion and cleanup
 ***
 ### Siyu Qian
 * Initial frontend project(create-react-app)
