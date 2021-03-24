@@ -46,9 +46,9 @@ Click one of the names below to quickly go to that Team Member:
 * Backend event handlers for lobby-ready and start-game
 * Tests for event handlers for lobby-ready and start-game 
 * Integration of frontend with backend
-* tested and fixed bugs found within integration
-* Frontend logic for medic and mafia night abilities and player voting during day
-* Frontend logic for dead players during night
+* tested and fixed bugs found within the integration
+* Frontend logic for medic and mafia night abilities and player voting during the day
+* Frontend logic for dead players during the night
 * Additional CSS for join-game + game-over screens. 
 ***
 ### Maric Kim
@@ -106,7 +106,12 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Anmol Thapar
-
+* Initial ReadMe
+* Helped plan backend architecture
+* Initial socket.io setup with first game events
+* Jest backend setup help
+* Backend Integration tests
+* Backend code reviews
 ***
 ### Alan Thomas
 
