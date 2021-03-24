@@ -1,0 +1,24 @@
+Backend testing is split up into 2 sections: integration tests and unit tests.
+
+Tests can be executed using `npm test` in the backend directory. They are also automatically run on every pull request, to ensure that the game still functions correctly before any code is merged.
+
+# Unit Tests
+
+The unit tests aim to test functionalities of the program in isolation. This includes tests for voting events, lobby admin events (i.e. joining, creating lobbies), and events related to game state changes.
+
+
+
+For unit tests, a mock component is included to allow for the creation and modification of a mock mafia game, to set up an optimal pre-test state for each test case.
+
+## Mafia Game Mock
+
+The mock game component can be found at `backend/test/mocks/MafiaGameMock.js`. This has several functions that can be called to create and modify the mock game's state.
+- `createMafiaGameWithOnePlayerMock`: initialises the mock game, and adds a single player to the game. Returns a JSON object showing the various room elements, such as `roomID`, `mafiaGame`, `hostPlayer` and `socketIOServer`.
+- `addPlayer`: adds a single new player to a game. The game's room ID needs to be passed to this function.
+- `addPlayers`: same as addPlayer, but takes a list of players to add as input, instead of a single player.
+- `addMafiaVote`: adds a vote from a mafia player to another player in the specified game.
+- `switchPlayer`: switches the player from the test client socket to another player. Allows a single socket to take the role of multiple different players.
+
+# Integration Tests
+
+Integration tests aim to run through a combination of events in continuation. This is to ensure that the game flows correctly, and that the order of events and updates is correct.
