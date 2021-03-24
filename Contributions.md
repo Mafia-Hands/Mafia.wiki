@@ -73,6 +73,11 @@ Click one of the names below to quickly go to that Team Member:
 * Documentation
 ***
 ### Siyu Qian
+* Initialize frontend project
+* Wiki pages
+* Routing system
+* Prevent dead players to vote in a day or trial
+* First Reset Lobby frontend button version
 
 ***
 ### Sreeniketh Raghavan
