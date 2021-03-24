@@ -9,7 +9,7 @@
 6. Document Heroku and Pipeline in the wiki. 
 7. Create a domain model diagram
 8. Create a brief project description
-9. Come up with future ideas for the Mafia, for the next group. 
+9. Come up with future ideas for the Mafia App, for the next group. 
 10. Create a quality control team for final checks of the whole project before giving it to next group on Friday
 
 Full minutes can be found [here](https://docs.google.com/document/d/1kVSXgw6kSCRX2wRLbKP5nGekurpl0SEUwSvaTjcWLcs/edit?usp=sharing)
