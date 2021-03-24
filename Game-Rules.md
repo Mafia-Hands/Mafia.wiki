@@ -1,24 +1,25 @@
 # Rules of Mafia
-The Mafia game has different versions and we implemented two versions: **One-night version** and **Multi-night version**.
+There are many versions of Mafia but we have chosen to implement the classic Multi-Night version.
 
 ## Multi-night version
 **Number of players:** 6 players
 
 **Roles:** 1 Mafia, 1 Detective, 1 Medic, 1 Jester, and 2 Civilians
 
+**Note:** In the current iteration the number of players (and thus roles) is locked to 6 but the game can easily accommodate more players if necessary.
+
 **Game flow:**
 1. At Night, Mafia will choose someone to kill, Detective will choose someone to check if the player is a Mafia or not,
 Medic will decide who life to save that night.
-2. Jester and Civilians do not wake up at night
-3. Jester try to commit suicide and all players need to stop that
-4. Civilians are powerless and need to fight for their life during the Day time - convince everyone else that they are not Mafia.
+2. The Jester and Civilians do not wake up at night
+3. During the day, Town Members can vote to kill someone during the Trial phase.
+3. The Jester must convince Town Members to kill them during the Trial.
+4. Once the Trial is complete, day turns to night and the cycle continues.
 
 **Win conditions:**
-1. Mafia wins if a non-mafia gets killed in the voting phase
-2. Civilians wins if a mafia gets killed in the voting phase
-3. Jester wins if themselves gets killed in the voting phase
-4. Mafia wins if Mafia has an equal number of non-mafia
-5. Civilians wins if all Mafias are killed
+3. Jesters wins if they get killed in a Trial.
+4. Mafia win if the number of Mafia remaining is greater than or equal to the number of good Town Members remaining.
+5. Civilians win if all Mafia members are killed.
 
 ### Determining the number of players
 The idealized final version of the game would accommodate for a flexible 5-15 players. To calculate the roles for the players:
