@@ -127,6 +127,7 @@ Click one of the names below to quickly go to that Team Member:
 * Join lobby and voting socket implementation with tests 
 * Nickname validation in frontend
 * Documentation
+* Code reviewer
 ***
 ### Arjun Thakur
 * Created the first iteration of the game over screen component
