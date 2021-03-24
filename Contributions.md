@@ -86,11 +86,12 @@ Click one of the names below to quickly go to that Team Member:
 * Documentation
 ***
 ### Siyu Qian
-* Initialize frontend project
+* Initial frontend project(create-react-app)
 * Wiki pages
 * Routing system
 * Prevent dead players to vote in a day or trial
 * First Reset Lobby frontend button version
+* README.md expansion and cleanup
 
 ***
 ### Sreeniketh Raghavan
