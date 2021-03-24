@@ -18,7 +18,7 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Reeve D'Cunha
-* Frontend Team Lead
+* Frontend Team Co-ordinator
 * Frontend Code Reviewer
 * Implemented the Top Bar Components
 * Redesigned the Roles and Rules screen
@@ -27,7 +27,8 @@ Click one of the names below to quickly go to that Team Member:
 * Helped implement various Frontend components
 * Implemented CSS Styling for various CSS components
 * Helped test and fix bugs in the Frontend
-* Helped maintain documentation for Team Members
+* Helped maintain Project Documentation for Team Members
+* Reviewed Project Documentation
 * Helped maintain communication between Team Members
 
 
