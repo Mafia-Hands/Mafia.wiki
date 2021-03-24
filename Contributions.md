@@ -175,6 +175,14 @@ Click one of the names below to quickly go to that Team Member:
 * Documentation
 ***
 ### Seif Younes
+* Part of the planning team for deciding game rules and flow.
+* Initial skeleton code for backend.
+* Helped design the Socket.IO API for client-server communication
+* Reviewed a lot of backend code PRs
+* Worked on night time voting events for backend.
+* Restructured unit tests for backend and wrote unit tests for various events.
+* Cleaned up and commented some domain model code before handoff
+***
 
 
 
