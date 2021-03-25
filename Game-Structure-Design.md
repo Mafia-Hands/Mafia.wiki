@@ -1,0 +1,1 @@
+See our user flow and screen diagrams on details for the design of the game.
