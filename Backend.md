@@ -4,7 +4,7 @@ The Backend for this project uses Node.js and deploys on Heroku servers.
 
 ### Folder Structure
 ```
-src/
+Backend/
 ├─ Domain/
 ├─── DTO/
 ├─── Enum/
@@ -17,14 +17,22 @@ src/
 
 ```
 `./Domain/` contains the domain model objects, data transfer objects and the Enum types use thorughout the codebase.  
-`./Events/` contains files for each event type including: GameStartEvents, LobbyEvents, NightTimeVoteEvents, VoteEvents, and GameStateEvents.   
+`./Events/` contains all events used to control the mafia game 
 `./Test/` contains the unit and integration tests for the backend codebase
 
 ### Backend Events
 
-`index.js begins the connection and ensures that any events sent throughout the duration of the game are caught and handled.`
+The flow of the Mafia game is controlled by events that are stored in the `Backend/Events` folder. These events include: GameStartEvents, LobbyEvents, NightTimeVoteEvents, VoteEvents, and GameStateEvents.
 
+`index.js` begins the connection and ensures that any events sent throughout the duration of the game are caught and handled.
 
+To add additional events types, the event type and required logic must be created and added within the 'Events' folder.
+The event must then be imported into the `index.js` file and the loaded into in the `io.on` method.
+
+```
+// Listen for a "connection" event for incoming sockets.
+io.on('connection', (socket) => {
+```
 
 ### Backend testing 
 
