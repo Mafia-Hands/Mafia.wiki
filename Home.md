@@ -21,8 +21,8 @@ Welcome to the Mafia wiki!
 * **Implementation Details**
     * [Architecture](https://github.com/Mafia-Hands/Mafia/wiki/Architecture)
     * [Domain Models](https://github.com/Mafia-Hands/Mafia/wiki/Domain-Model)
-    * [Frontend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Frontend-Tech)
-    * [Backend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Tech)
+    * [Frontend](https://github.com/Mafia-Hands/Mafia/wiki/Frontend)
+    * [Backend](https://github.com/Mafia-Hands/Mafia/wiki/Backend)
     * [Socket.IO Internal API](https://github.com/Mafia-Hands/Mafia/wiki/Socket.IO-Internal-API)
     * [Socket.IO Examples](https://github.com/Mafia-Hands/Mafia/wiki/Socket.io-Examples)
     * [Backend Testing Infrastructure](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Testing-Infrastructure) 
