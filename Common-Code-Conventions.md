@@ -1,6 +1,9 @@
 This project follows the conventions listed in the Airbnb Javascript Style Guide. Linting has also been configured to follow this convention. 
 [Click Here](https://github.com/airbnb/javascript) if you would like to read the whole guide, but the most common conventions are listed below.
 
+- We use ESLint, and a Husky pre-commit hook to enforce that.
+- We also use Prettier. _PLEASE_ install the Prettier extension in your IDE (ideally Visual Studio Code), and set the configuration to our `prettierrc` file.
+
 ## Naming Conventions
 
 ### Local variable, field and function names
@@ -45,9 +48,6 @@ This project follows the conventions listed in the Airbnb Javascript Style Guide
 - Leave 1 empty line before and after a function
 - Leave an empty line at the end of a file
 - Group variables together (wherever it makes sense) without any empty lines in between variable declarations
-
-### Linter
-- Use the same IDE linter
 
 <br />
 
