@@ -22,6 +22,8 @@ Medic will decide who life to save that night.
 2. Mafia win if the number of Mafia remaining is greater than or equal to the number of good Town Members remaining.
 3. Civilians win if all Mafia members are killed.
 
+The win condition is checked at the end of night time and at the end of trial time as well. Code that checks for this resides in `Room.js`, in `getWinningRole`
+
 ### Determining the number of players
 The idealized final version of the game would accommodate for a flexible 5-15 players. To calculate the roles for the players:
 
