@@ -27,6 +27,7 @@ Team 4 has implemented an MVP version of Mafia where the whole game is playable.
 2. Role counts settings 
 3. Add more other roles into the game if possible
 4. Add other modes (e.g. One-Night instead of Multi-Night)
-5. Become the new Among Us 
-6. Addition of background music and sound settings
-7. Addition of a voice chat
+5. Addition of background music and sound settings
+6. Addition of a voice chat
+7. Become the new Among Us 
+
