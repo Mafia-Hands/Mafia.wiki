@@ -20,7 +20,11 @@ src/
 `./Events/` contains files for each event type including: GameStartEvents, LobbyEvents, NightTimeVoteEvents, VoteEvents, and GameStateEvents.   
 `./Test/` contains the unit and integration tests for the backend codebase
 
-### a
+### Backend Events
+
+`index.js begins the connection and ensures that any events sent throughout the duration of the game are caught and handled.`
+
+
 
 ### Backend testing 
 
@@ -31,4 +35,5 @@ Backend testing is split up into 2 main sections:
 These tests are further detailed on the [Backend-Testing-Infrastructure page](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Testing-Infrastructure)
 
 ## Backend server deployment
-
+The Backend server is currently deployed on Heroku. 
+Further details are on the [DevOps page](https://github.com/Mafia-Hands/Mafia/wiki/DevOps:-Continuous-Testing-and-Continuous-Deployment#continuous-deployment-with-heroku)
