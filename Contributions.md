@@ -135,6 +135,17 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Sreeniketh Raghavan
+* Helping coordinate tasks and meetings for the backend team and with the overall backend planning
+* Created the common coding convention guidelines for everyone in the team to follow
+* Part of the planning team for deciding the backend architecture including the domain models, managers and message types
+* Added an issue template for backend issues
+* Drafted the initial set of backend issues 
+* Designed the 'start-game' event handler which is responsible for the random role allocation when the game starts
+* Helped with the start day, start trial, trial end and discussion event handlers
+* Drafting and presenting the future work section of the demo
+* Documenting issues for future work
+* Refactoring parts of the backend 
+* Worked on adding mocks and refactoring the unit tests
 
 ***
 ### Justin Teo
