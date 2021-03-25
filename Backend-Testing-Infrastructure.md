@@ -23,7 +23,7 @@ The mock game component can be found at `backend/test/mocks/MafiaGameMock.js`. T
 
 ## Other notes
 * When mocking players for a mock Mafia Game, if you want a particular game over outcome, be sure to create enough players and specific roles to satisfy the logic in `Room.js`'s `getWinningRole`.
-* **BUG**: When using the mock `MafiaGameMock`, and first creating the `MafiaGame` mock with `createMafiaGameWithOnePlayerMock`, we create a `hostPlayer` and assign that to the current socket. However, we do not actually add the player to the room's `players` array. This means that for the unit tests, we don't actually take into account this `hostPlayer` when, for instance, we are calculating votes. See [Issue #275](https://github.com/Mafia-Hands/Mafia/issues/275) for more details.
+* 🐛🐛 **BUG**: When using the mock `MafiaGameMock`, and first creating the `MafiaGame` mock with `createMafiaGameWithOnePlayerMock`, we create a `hostPlayer` and assign that to the current socket. However, we do not actually add the player to the room's `players` array. This means that for the unit tests, we don't actually take into account this `hostPlayer` when, for instance, we are calculating votes. See [Issue #275](https://github.com/Mafia-Hands/Mafia/issues/275) for more details.
 
 # Integration Tests
 
