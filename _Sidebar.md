@@ -7,6 +7,7 @@
 * **Game Details**
     * [Mafia Game Rules](https://github.com/Mafia-Hands/Mafia/wiki/Game-Rules)
     * [Mafia Game Structure Design](https://github.com/Mafia-Hands/Mafia/wiki/Game-Structure-Design)
+         * [User Flow](https://github.com/Mafia-Hands/Mafia/wiki/User-Flow)
 * **Project Details**
     * [Team](https://github.com/Mafia-Hands/Mafia/wiki/Team)
     * [Contributions](https://github.com/Mafia-Hands/Mafia/wiki/Contributions)
