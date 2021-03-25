@@ -1,4 +1,4 @@
-Team 4 has implemented an MVP version of Mafia where the whole game is playable. However, we believe there are many possibilities to expand on what is currently offered. We have added these as Issues under the `future-works` label but they are also listed on this page for ease of viewing.
+Team 4 has implemented an MVP version of Mafia where the whole game is playable. However, we believe there are many possibilities to expand on what is currently offered. We have added these as Issues under the `future work` label but they are also listed on this page for ease of viewing.
 
 # Possible Frontend Additions
 1. Chatbox - So that players can chat while in the pre-game lobby as well as during the game
