@@ -11,9 +11,9 @@ src/
 ├─ Hooks/
 ```
 `./Pages/` primarily contains wrappers that act as 'Pages' for the components themselves. Pages are built using multiple components at once that are grouped together to act as a single page.  
-`./Components/` contains files with modular components that are re-used throughout the frontend. 
-`./Styles/` contains `____.module.css` CSS files for any Component and Page that needs to be styled.
-`./Hooks/` contains files that maintain the Game's Local state for each Player.
+`./Components/` contains files with modular components that are re-used throughout the frontend.   
+`./Styles/` contains `____.module.css` CSS files for any Component and Page that needs to be styled.  
+`./Hooks/` contains files that maintain the Game's Local state for each Player.  
 
 
 ### UI Toolkit and Styling
