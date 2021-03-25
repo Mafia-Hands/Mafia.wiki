@@ -31,7 +31,11 @@ docs/branch-name
 Bug fix:   
 ```bash
 bug/branch-name 
-```    
+```   
+Tests:   
+```bash
+testing/branch-name 
+```   
 Refactoring:   
 ```bash
 refactor/branch-name 
