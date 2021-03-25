@@ -19,7 +19,7 @@ The mock game component can be found at `backend/test/mocks/MafiaGameMock.js`. T
 - `addMafiaVote`: adds a vote from a mafia player to another player in the specified game.
 - `addTrialVote`: adds votes for killing off players during a trial.
 - `addDayVote`: adds a vote from a player to another player, when voting to put people on trial.
-- `switchHostPlayer`: switches the player from the test client socket to another player. Allows a single socket to take the role of multiple different players.
+- `switchPlayer`: switches the player from the test client socket to another player. Allows a single socket to take the role of multiple different players.
 
 ## Other notes
 * When mocking players for a mock Mafia Game, if you want a particular game over outcome, be sure to create enough players and specific roles to satisfy the logic in `Room.js`'s `getWinningRole`.
