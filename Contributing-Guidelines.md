@@ -63,15 +63,3 @@ If more than one person works on an issue, ensure this is documented in the issu
 * `git pull upstream main` to update your local main branch
 * `git log` to ensure that you have pulled in the changes
 * `git push` to push your synced changes to your forked branch
-
-## Process to sync upstream and discard changes in your forked branch if they are out of sync (Dangerous)
-* Ensure that you upstream is set in local branch, if not, run `git remote add upstream https://github.com/Mafia-Hands/Mafia`
-* Now that you have upstream setup, you will need to delete your local main branch, so **make sure your changes are already merged**!
-* First, checkout to a branch that is not main in your local repo.
-* Next, you will need to delete your local `main`, `git branch -D main`
-* Next, you will pull the `main` branch from upstream. `git checkout --track upstream/main`
-* Quick sanity check: `git status` to ensure you are synced with `upstream/main`
-* You will now need to force push your local main to your forked branch. `git push origin main --force`
-* Checkout to a new branch and delete your existing main - `git checkout -b feature/xxx`, `git branch -D main`
-* Recover your now forked main branch that is no longer out of date - git checkout --track origin/main
-* Last sanity check - `git status` to ensure that you are sync with `origin/main`, and **not** `upstream/main`
