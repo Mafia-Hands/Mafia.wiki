@@ -13,7 +13,7 @@ src/
 `./Pages/` primarily contains wrappers that act as 'Pages' for the components themselves. Pages are built using multiple components at once that are grouped together to act as a single page.  
 `./Components/` contains files with modular components that are re-used throughout the frontend.   
 `./Styles/` contains `____.module.css` CSS files for any Component and Page that needs to be styled.  
-`./Hooks/` contains files that maintain the Game's Local state for each Player.  
+`./Hooks/` contains files that maintain the Game's Local state for each Client.  
 
 
 ### UI Toolkit and Styling
@@ -24,10 +24,10 @@ Additionally, we have also created a Colour Scheme that must be used throughout 
 
 ### Using Game State Context 
 
-The Game State context stores all the information needed by the Player in order for the game to function completely and the frontend to render correctly. 
+The Game State context stores all the information needed by the Client in order for the game to function completely and the frontend to render correctly. 
 Information stored includes, but is not limited to: Player Nickname, Player Role, Current Game Phase, Current Day/Night etc.
 
-All of this information gets passed to and from the server by each Player (Socket) and while Players might share some public information (e.g. Current Game Phase), no Player will have access to private information and all private information is unique to the current player.
+All of this information gets passed to and from the server by each Client (Socket) and while Clients might share some public information (e.g. Current Game Phase), no Client will have access to private information and all private information is unique to the current Client.
 
 These files are stored in `./Hooks` and the file `useGameState.js` is the one that is most frequently used as it contains all of the game-specific information. `useLobbyState.js` is primarily used to render information in the Lobby Screen.
 
@@ -53,7 +53,7 @@ const isDead = !gameState.alivePlayers.includes(playerName);
 ```
   
 **4. OPTIONAL: Update state information from within your component**  
-For most cases, the hook files will do all the state updating after getting information from the Server. However, in some cases you might want to manually change information for your player.
+For most cases, the hook files will do all the state updating after getting information from the Server. However, in some cases you might want to manually change information for your Client.
 
 To do this, you need to make sure that there is a reducer case for your action type. In the example below, the type is `show-selected`. You then need to specify the fields as dictated in the reducer to update the state information.
 
