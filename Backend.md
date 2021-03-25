@@ -34,11 +34,13 @@ The event must then be imported into the `index.js` file and the loaded into in 
 io.on('connection', (socket) => {
 ```
 
+Events are caught and handled through the use of sockets which are further explained on the the [Socket.IO Internal API page](https://github.com/Mafia-Hands/Mafia/wiki/Socket.IO-Internal-API) and the [Socket.IO examples page](https://github.com/Mafia-Hands/Mafia/wiki/Socket.io-Examples)
+
 ### Backend testing 
 
 Backend testing is split up into 2 main sections: 
-1. unit testing
-2. integration testing involving mocks
+1. unit testing involving mocks
+2. integration testing
 
 These tests are further detailed on the [Backend-Testing-Infrastructure page](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Testing-Infrastructure)
 
