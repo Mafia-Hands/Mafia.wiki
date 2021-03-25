@@ -20,8 +20,15 @@ src/
 
 ### a
 
-### b
+### backend testing 
+
+Backend testing is split up into 2 main sections: 
+1. unit testing
+2. integration testing involving mocks
+
+These tests are further detailed on the [Backend-Testing-Infrastructure page](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Testing-Infrastructure)
 
 
 
-## c
+
+## Backend server deployment
