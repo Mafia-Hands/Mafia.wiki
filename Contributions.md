@@ -146,6 +146,7 @@ Click one of the names below to quickly go to that Team Member:
 * Documenting issues for future work
 * Refactoring parts of the backend 
 * Worked on adding mocks and refactoring the unit tests
+* Conducting final project and documentation checks before the A1 submission
 
 ***
 ### Justin Teo
