@@ -69,10 +69,3 @@
 ![image](https://user-images.githubusercontent.com/49884519/111598253-fd425c80-8809-11eb-914a-164d8dc28096.png)
 ![image](https://user-images.githubusercontent.com/49884519/111598428-2bc03780-880a-11eb-9a4b-3f44fd22de6b.png)
 ![image](https://user-images.githubusercontent.com/49884519/111598465-367acc80-880a-11eb-89ec-0e911c0ed614.png)
-
-
-
-
-# User flow
-
-https://miro.com/welcome/Ncyz555ARRkoO0rzbTkUqHcdtnZtdw5zyGYyFo2CkwACQTxKPMIhAS5bF2YOHP4X
