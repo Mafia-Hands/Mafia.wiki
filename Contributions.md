@@ -12,7 +12,7 @@ Click one of the names below to quickly go to that Team Member:
 ### Whole Team
 * PR review
 * Documentation
-
+* Issue approvals & creation of issues
 
 ***
 
@@ -105,6 +105,17 @@ Click one of the names below to quickly go to that Team Member:
 
 ***
 ### Jennifer Lowe
+* Mostly was involved with writing the meeting minutes for team-wide meetings + backend meetings
+* API design - helped create the Socket.IO event communication structure
+* Helped create the base rules of the game. Designed the flow of the game
+* Implemented night, day and trial state change event handlers in the backend, and helped with the game start event handlers
+* Tests
+     * Set up the mock for the unit tests.
+     * Wrote unit tests for night state, day state and trial state change event handlers
+* Demo - helped create the slides
+* Documentation
+     * Various bits of documentation, e.g. how we comment in `CONTRIBUTING`
+     * Created diagrams, including architecture diagram, user flow diagram, time sequence for how our Socket.IO events flow
 
 ***
 ### Jaimee McLaughlan
