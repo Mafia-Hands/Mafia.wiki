@@ -12,4 +12,4 @@ When the backend was being developed initially, there were not a lot of tests de
 
 ## Hosting frontend on Netlify
 
-Initially, the frontend deployment used Netlify as the hosting service. We did not consider that Netlify had a quite strict limit on build minutes for the free tier, and we ended up running out of build minutes for our deployment. This has now been resolved by using Heroku to host the frontend.
+Initially, the frontend deployment used Netlify as the hosting service. We did not consider that Netlify had a quite strict limit on build minutes for the free tier, and we ended up running out of build minutes for our deployment. This has now been resolved by using Heroku to host the frontend as well as the backend.
