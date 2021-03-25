@@ -19,7 +19,7 @@ src/
 ### UI Toolkit and Styling
 The Frontend utilises the Material UI React Toolkit. Material UI was utilised for the simple and customizable nature of its components. Additionally, we have also created a Colour Scheme. This scheme has been followed throughout the application ensuring a consistent look and feel.
 
-[Colour Scheme](https://imgur.com/a/o7WJ4aB)
+![Colour Scheme](https://imgur.com/ziv4CDi)
 
 ### Using Game State Context 
 
