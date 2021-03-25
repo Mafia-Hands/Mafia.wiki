@@ -3,6 +3,7 @@
 
 * Screen diagrams are subject to change as requirements change within the project. 
 * Each Figma "page" represents an iteration of the game. 
+* **NOTE**: Seer = detective
 
 ## **The detail of these screen diagrams are listed under:**
 ### 1. Home Screen
