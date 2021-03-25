@@ -163,6 +163,8 @@ Click one of the names below to quickly go to that Team Member:
 * Nickname validation in frontend
 * Project documentation
 * Code reviewer
+* Time sequence Diagram
+* Socket.io Examples
 ***
 ### Arjun Thakur
 * Created the first iteration of the game over screen component
