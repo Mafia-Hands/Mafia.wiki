@@ -109,10 +109,10 @@ Click one of the names below to quickly go to that Team Member:
 * API design - helped create the Socket.IO event communication structure
 * Helped create the base rules of the game. Designed the flow of the game
 * Backend architecture planning
-* Implemented night, day and trial state change event handlers in the backend, and helped with the game start event handlers
-* Tests - set up the mock for the unit tests and wrote unit tests for night state, day state and trial state change event handlers
+* Implemented night, day and trial state change backend handlers, and helped with the game start backend handlers
+* Tests - set up the mock for the unit tests and wrote tests for night, day and trial state change backend handlers
 * Demo - helped create the slides
-* Documentation & created diagrams, including architecture diagram, user flow diagram, time sequence for how our Socket.IO events flow
+* Documentation & created diagrams for: architecture, user flow, time sequence for  Socket.IO events
 
 ***
 ### Jaimee McLaughlan
