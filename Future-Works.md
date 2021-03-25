@@ -20,6 +20,7 @@ Team 4 has implemented an MVP version of Mafia where the whole game is playable.
 4. Deal with client disconnection (assume that they are dead and recheck win condition)
 5. The first element in the array is the host in the Lobby -- a better way to store this?
 6. Logging/statistics of players
+7. Linking to a database to store data and for authentication purposes
 
 # Possible Overall Additions
 1. 5-15 variable lobby size
@@ -27,3 +28,5 @@ Team 4 has implemented an MVP version of Mafia where the whole game is playable.
 3. Add more other roles into the game if possible
 4. Add other modes (e.g. One-Night instead of Multi-Night)
 5. Become the new Among Us 
+6. Addition of background music and sound settings
+7. Addition of a voice chat
