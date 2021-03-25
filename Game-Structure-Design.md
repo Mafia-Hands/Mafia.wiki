@@ -1,7 +1,3 @@
-This page consists of documents relating to the design & flow of the game.
-
-GO TO: [Screen diagrams/Wireframes](https://github.com/Mafia-Hands/Mafia/wiki/Game-Structure-Design#screen-diagrams--wireframes) or [User Flow]()
-
 # Screen diagrams / Wireframes
 [https://www.figma.com/file/WqBOMzKZXYlEAtOL9y1k7Z/MAFIA?node-id=90%3A0](https://www.figma.com/file/WqBOMzKZXYlEAtOL9y1k7Z/MAFIA?node-id=90%3A0)
 
