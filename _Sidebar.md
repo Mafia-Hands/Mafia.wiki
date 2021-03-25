@@ -14,6 +14,7 @@
     * [Contributions](https://github.com/Mafia-Hands/Mafia/wiki/Contributions)
     * [Meeting Minutes](https://github.com/Mafia-Hands/Mafia/wiki/Meeting-Minutes)
     * [MVP Outline](https://github.com/Mafia-Hands/Mafia/wiki/MVP-Outline)
+    * [Mistakes](https://github.com/Mafia-Hands/Mafia/wiki/Mistakes)
 * **Implementation Details**
     * [Architecture](https://github.com/Mafia-Hands/Mafia/wiki/Architecture)
     * [Domain Models](https://github.com/Mafia-Hands/Mafia/wiki/Domain-Model)
