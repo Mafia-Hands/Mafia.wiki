@@ -19,5 +19,6 @@ Welcome to the Mafia wiki!
     * [Domain Models](https://github.com/Mafia-Hands/Mafia/wiki/Domain-Model)
     * [Frontend Tech](https://github.com/Mafia-Hands/Mafia/wiki/Frontend-Tech)
     * [Socket.IO Internal API](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Tech)
-    * [Socket.IO Examples](https://github.com/Mafia-Hands/Mafia/wiki/Socket.io-Examples) 
+    * [Socket.IO Examples](https://github.com/Mafia-Hands/Mafia/wiki/Socket.io-Examples)
+    * [Backend Testing Infrastructure](https://github.com/Mafia-Hands/Mafia/wiki/Backend-Testing-Infrastructure) 
     * [DevOps: Continuous Testing and Continuous Deployment](https://github.com/Mafia-Hands/Mafia/wiki/DevOps:-Continuous-Testing-and-Continuous-Deployment)
