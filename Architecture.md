@@ -3,6 +3,9 @@ The architecture of our Mafia game is relatively simple. The frontend is a React
 
 ![Architecture Diagram](https://drive.google.com/uc?export=view&id=18xx_W1lrB1FymvZhJHu_n_9QwS88xpkw)
 
+![File Diagram](https://drive.google.com/file/d/1ZhSljFm0yKAXvjb6poPZnW60f9Hblt0O/view?usp=sharing)
+
+
 ### On Start-Up
 When the end-user navigates to [the entry endpoint](https://mafia-hands-frontend-cd.herokuapp.com/), the frontend will display the `HomePage` component back to the user. When the user decides to enter a nickname and click either to join a lobby or create a new lobby, a new socket connection forms with the NodeJS backend server. The frontend will emit the appropriate lobby starting event, and the backend will handle the event by assigning the socket object a room (which is basically the lobby that the user has joined/created). The backend will also update the relevant domain model objects - in this case, act as our in-memory storage.
 
