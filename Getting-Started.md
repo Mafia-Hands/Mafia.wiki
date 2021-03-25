@@ -1,8 +1,10 @@
 # Prerequisites
 
-_**On Windows?**_ We recommend using WSL for its ease of use when using Node.JS as well as Git for this project. You can follow [this guide](https://docs.microsoft.com/en-us/windows/nodejs/setup-on-wsl2) to install WSL 2, as well as set up Visual Studio Code, Git and Node.JS on your Windows system.
+_**On Windows?**_   
+We recommend using WSL for its ease of use when using Node.JS as well as Git for this project. You can follow [this guide](https://docs.microsoft.com/en-us/windows/nodejs/setup-on-wsl2) to install WSL 2, as well as set up Visual Studio Code, Git and Node.JS on your Windows system.
 
-**_Not on Windows?_** No worries! Follow the steps below to install the required tools for this project.
+**_Not on Windows?_**   
+No worries! Follow the steps below to install the required tools for this project.
 
 ### **1. Node.JS and NPM**
 This project is built using the Node JS platform. Please follow the relevant instructions to [install](https://nodejs.org/en/download/) it on the platform of your choice. 
