@@ -3,7 +3,7 @@ The architecture of our Mafia game is relatively simple. The frontend is a React
 
 ![Architecture Diagram](https://drive.google.com/uc?export=view&id=18xx_W1lrB1FymvZhJHu_n_9QwS88xpkw)
 
-![File Diagram](https://drive.google.com/file/d/1ZhSljFm0yKAXvjb6poPZnW60f9Hblt0O/view?usp=sharing)
+![File Diagram](https://drive.google.com/uc?export=view&id=1ZhSljFm0yKAXvjb6poPZnW60f9Hblt0O)
 
 
 ### On Start-Up
