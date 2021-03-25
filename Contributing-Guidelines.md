@@ -62,9 +62,11 @@ refactor/branch-name
 
 ## Pull request process
 
-Use the PR title to summerise changes; and the body to give further detail on specific changes (reference associated issues here).
+All contributors in the team have been given merge access to allow each individual to merge their own PR. This allows for efficient work with no delays and having to depend on a specific group of contributors to merge PRs. 
 
-All PRs must be reviewed and approved by at least two other team members before being merged. A review means running the test suite, running the code, and ensuring the code works as expected.
+Use the PR title to summarise changes; and the body to give further detail on specific changes (reference associated issues here).
+
+All PRs must be reviewed and approved by at least two other team members before being merged. A review means running the test suite, running the code, and ensuring the code works as expected. Once 2 approving reviews have been submitted, only the author of the PR can merge the branch into `main`. 
 
 If you think certain parts of your changes need particular attention, please leave a comment on the PR highlighting these particular changes.
 
@@ -74,7 +76,7 @@ When completely a PR make sure you use **'Squash & Merge'.**
 
 ## Creating issues
 
-All issues need to be approved by one other contributer before work on that issue can begin.
+All issues need to be approved by one other contributor before work on that issue can begin.
 
 You can create a new issue to document bugs (including documentation issues) or request new features that were not included in the initial list of issues. 
 
