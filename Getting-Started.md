@@ -17,7 +17,7 @@ To contribute to this project, please use Git. You can install it on the platfor
 ### **3. Visual Studio Code and Prettier**
 The text editor of choice for this project is Visual Studio Code. This is because it incorporates nicely with WSL and Git. VS Code also has an extension called Prettier that can be used to format your code according to our conventions automatically. You can install VS Code on your platform [here](https://code.visualstudio.com/download) and install the Prettier extension on VS Code [here.](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
-Prettier should automatically recognise our config file when you work on this project. To use it, you can follow [this guide](https://www.codereadability.com/automated-code-formatting-with-prettier/) to learn how to run Prettier. We recommend enabling the _Format on Save_ option to make your life easier!
+Prettier should automatically recognise our `.prettierrc` config file when you work on this project. To use it, you can follow [this guide](https://www.codereadability.com/automated-code-formatting-with-prettier/) to learn how to run Prettier. We recommend enabling the _Format on Save_ option to make your life easier!
 
 
 # Running this Project
