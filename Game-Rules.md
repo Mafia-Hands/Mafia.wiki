@@ -2,11 +2,16 @@
 There are many versions of Mafia but we have chosen to implement the classic Multi-Night version.
 
 ## Multi-night version
-**Number of players:** 6 players
+**Number of players:** 6-15 players
 
-**Roles:** 1 Mafia, 1 Detective, 1 Medic, 1 Jester, and 2 Civilians
+**Roles:** 
 
-**Note:** In the current iteration the number of players (and thus roles) is locked to 6 but the game can easily accommodate more players if necessary.
+There are a number of possible roles that a player can be. Players are randomly assigned one of these roles at the start of each game. The number of players with each role is [calculated](https://github.com/Mafia-Hands/Mafia/wiki/Game-Rules/#determining-roles-based-on-the-number-of-players) based on the total number of players in the game session.
+- Mafia - work together with other Mafia to kill other Town Members without being caught
+- Detective - investigate other Town Members to determine whether or not they are Mafia
+- Medic - save Town Members from being killed by Mafia during the night
+- Jester - convince the other Town Members to kill you in a Trial during the day
+- Civilians - work together with other Town Members to vote all Mafia out in Trials during the day
 
 **Game flow:**
 1. At Night, Mafia will choose someone to kill, Detective will choose someone to check if the player is a Mafia or not,
@@ -24,8 +29,8 @@ Medic will decide who life to save that night.
 
 The win condition is checked at the end of night time and at the end of trial time as well. Code that checks for this resides in `Room.js`, in `getWinningRole`
 
-### Determining the number of players
-The idealized final version of the game would accommodate for a flexible 5-15 players. To calculate the roles for the players:
+### Determining roles based on the number of players
+The game accommodates for a flexible 6-15 players. To calculate the roles for the players:
 
 **Mafia**
 The calculation for the number of mafia differs depending on the number of players. Below a certain threshold `11`, that being the number of players, the number of mafia can be determined by: `numOfPlayers / 6`. Above the threshold would be `numOfPlayers / 10`.
