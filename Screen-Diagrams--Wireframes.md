@@ -1,4 +1,4 @@
-# Screen Diagrams/Wireframes
+# Screen Diagrams/Wireframes (as designed in Figma)
 ## Gameplay screens
 https://www.figma.com/file/zoB3yUb1s6WonkGmRZcRYR/MAFIA-Assignment-2?node-id=366%3A169
 ## Login Screen
