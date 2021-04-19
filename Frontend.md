@@ -19,9 +19,9 @@ src/
 ### UI Toolkit and Styling
 The Frontend utilises the Material UI React Toolkit. Material UI was utilised for the simple and customizable nature of its components. Additionally, we have also created a Colour Scheme. This scheme has been followed throughout the application ensuring a consistent look and feel.
 
-You can find this colour scheme in `./Styles/colourScheme.css` and you can look at the CSS files to see how we have used them.
+You can find this colour scheme in [`./Styles/colourScheme.css`](https://github.com/Mafia-Hands/Mafia/blob/a2-main/frontend/src/Styles/colourScheme.css) and you can look at the CSS files to see how we have used them.
 
-![Colour Scheme](https://i.imgur.com/TSP38Oi.png)
+![Colour Scheme](https://i.imgur.com/LmWIZeB.png)
 
 ### Using Game State Context 
 
@@ -68,5 +68,7 @@ dispatch({
 
 ## Semi-automated testing with puppeteer
 > Puppeteer is a Node library which provides a high-level API to control Chrome or Chromium over the DevTools Protocol. 
+
+***19/04/2021 This does not currently work due to changes in the workflow, but can be adapted easily in the future.***
 
 Puppeteer is used in this project to quickly create six clients to start up the game. You can find the instruction for building and running here: https://github.com/Mafia-Hands/Mafia/tree/main/frontend/puppeteer
